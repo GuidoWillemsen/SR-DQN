@@ -1,0 +1,2 @@
+RL code divides costs by 200 and discounts with gamma, which means the reported “cumReward” is not the same cost metric as Guido’s paper.
+
